@@ -1,6 +1,6 @@
 # Financial Advisor: Database Layer
 
-The database and data-access code behind an AI financial chatbot website with a built-in spending tracker. It was built by Solomon George
+The database and data-access code behind the AI financial chatbot website, built by Solomon George
 
 This folder holds my part of the project: a **Supabase (PostgreSQL) database** and a **Python module** that handles user login and stores and retrieves chat histories, so users can save a conversation and pick it up again later.
 
